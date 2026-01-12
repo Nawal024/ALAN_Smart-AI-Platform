@@ -37,17 +37,31 @@ Styling: Tailwind CSS / Custom UI Frameworks.
 ## 📁 Project Structure
 
 alan/
+│
 ├── android/
 ├── ios/
 ├── web/
+├── assets/
 ├── firebase/
 │   ├── firestore.rules
-│   └── firestore.indexes.json
+│   ├── firestore.indexes.json
+│   ├── firebase.json
+│   └── functions/
+│       ├── package.json
+│       ├── index.js
+│       └── api_manager.js
+│
 ├── lib/
+│   ├── main.dart
+│   ├── index.dart
 │   ├── auth/
 │   ├── backend/
-│   └── flutter_flow/
+│   ├── flutter_flow/
+│   └── u_s_e_r_type/
+│
+├── test/
 ├── pubspec.yaml
+├── analysis_options.yaml
 └── README.md
 
 ⚙️ Setup & Installation

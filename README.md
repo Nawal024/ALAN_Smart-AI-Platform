@@ -34,22 +34,21 @@ Intelligence: Gemini AI API.
 
 Styling: Tailwind CSS / Custom UI Frameworks.
 
-📁 Project Structure
-Plaintext
+## 📁 Project Structure
 
-alan-platform/
-├── flutter-app/             # Main application codebase
-│   ├── lib/
-│   ├── firebase/            # Database rules and cloud functions
-│   └── assets/
-├── price-radar-web/         # React-based AI module
-│   ├── src/
-│   │   ├── components/      # UI components (Cards, Search, Radar)
-│   │   ├── services/        # Gemini AI integration logic
-│   │   └── hooks/           # Custom React hooks for data fetching
-│   └── public/
-├── README.md
-└── package.json
+alan/
+├── android/
+├── ios/
+├── web/
+├── firebase/
+│   ├── firestore.rules
+│   └── firestore.indexes.json
+├── lib/
+│   ├── auth/
+│   ├── backend/
+│   └── flutter_flow/
+├── pubspec.yaml
+└── README.md
 
 ⚙️ Setup & Installation
  Open the project in FlutterFlow or clone the flutter-app directory and run flutter pub get.
